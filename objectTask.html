@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Object Tasks</h1>
+
+    <script>
+
+        // 1.Create a student object with the properties name, age, and grade.
+
+        let student = {
+            name: "Vedika",
+            age: 20,
+            grade: "A"
+        };
+
+        console.log(student);
+
+
+        // 2.Access and print the brand, model, and year properties from a car object.
+
+        let car = {
+            brand: "Toyota",
+            model: "Fortuner",
+            year: 2024
+        };
+
+        console.log(car.brand);
+        console.log(car.model);
+        console.log(car.year);
+
+
+        // 3.Add a new property city to a person object.
+
+        let person = {
+            name: "Rahul",
+            age: 25
+        };
+
+        person.city = "Pune";
+
+        console.log(person);
+
+
+        // 4.Update the price property of a laptop object.
+
+        let laptop = {
+            brand: "HP",
+            price: 50000
+        };
+
+        laptop.price = 55000;
+
+        console.log(laptop);
+
+
+        // 5.Delete the salary property from an employee object.
+
+        let employee = {
+            name: "Amit",
+            salary: 30000,
+            department: "IT"
+        };
+
+        delete employee.salary;
+
+        console.log(employee);
+
+
+        // 6.Count the total number of properties in a book object.
+
+        let book = {
+            title: "JavaScript",
+            author: "John",
+            price: 500
+        };
+
+        console.log(Object.keys(book).length);
+
+
+        // 7.Print all key-value pairs of a mobile object using a loop.
+
+        let mobile = {
+            brand: "Samsung",
+            model: "A16",
+            price: 18000
+        };
+
+        for (let key in mobile) {
+            console.log(key + " : " + mobile[key]);
+        }
+
+
+        // 8.Check whether the email property exists in a user object.
+
+        let user = {
+            name: "Priya",
+            email: "priya@gmail.com"
+        };
+
+        console.log("email" in user);
+
+
+        // 9.Calculate the sum of all numeric values in a marks object.
+
+        let marks = {
+            Maths: 80,
+            Science: 75,
+            English: 90
+        };
+
+        let sum = 0;
+
+        for (let key in marks) {
+            sum += marks[key];
+        }
+
+        console.log("Total Marks =", sum);
+
+
+        // 10.Find the highest score and the corresponding student's name in a scores object.
+
+        let scores = {
+            Rahul: 85,
+            Priya: 92,
+            Amit: 78,
+            Neha: 88
+        };
+
+        let highest = 0;
+        let topper = "";
+
+        for (let name in scores) {
+            if (scores[name] > highest) {
+                highest = scores[name];
+                topper = name;
+            }
+        }
+
+        console.log("Topper =", topper);
+        console.log("Highest Score =", highest);
+    </script>
+</body>
+
+</html>
